@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://apexathletic.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://apexathletic.com/about</loc><priority>0.8</priority></url>
-  <url><loc>https://apexathletic.com/programs</loc><priority>0.9</priority></url>
-  <url><loc>https://apexathletic.com/membership</loc><priority>0.9</priority></url>
-  <url><loc>https://apexathletic.com/trainers</loc><priority>0.8</priority></url>
-  <url><loc>https://apexathletic.com/contact</loc><priority>0.8</priority></url>
+  <url><loc>https://apex-athletic-gym.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://apex-athletic-gym.netlify.app/about</loc><priority>0.8</priority></url>
+  <url><loc>https://apex-athletic-gym.netlify.app/programs</loc><priority>0.9</priority></url>
+  <url><loc>https://apex-athletic-gym.netlify.app/membership</loc><priority>0.9</priority></url>
+  <url><loc>https://apex-athletic-gym.netlify.app/trainers</loc><priority>0.8</priority></url>
+  <url><loc>https://apex-athletic-gym.netlify.app/contact</loc><priority>0.8</priority></url>
 </urlset>

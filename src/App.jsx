@@ -44,6 +44,13 @@ export default function App() {
 
   useEffect(() => {
     document.title = PAGE_TITLES[currentPage] || PAGE_TITLES.home;
+    let robotsMeta = document.querySelector('meta[name="robots"]');
+    if (!robotsMeta) {
+      robotsMeta = document.createElement('meta');
+      robotsMeta.name = 'robots';
+      document.head.appendChild(robotsMeta);
+    }
+    robotsMeta.content = currentPage === 'admin' ? 'noindex, nofollow' : 'index, follow';
   }, [currentPage]);
 
   useEffect(() => {
