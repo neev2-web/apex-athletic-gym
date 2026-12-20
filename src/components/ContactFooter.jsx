@@ -19,7 +19,6 @@ export default function ContactFooter({ onNavigate, onOpenEnquiry }) {
   const [email, setEmail] = useState('');
   const [subError, setSubError] = useState('');
   const [isSubscribing, setIsSubscribing] = useState(false);
-  const [subMode, setSubMode] = useState('demo');
   const [subscribed, setSubscribed] = useState(false);
 
   const handleSubscribe = async (e) => {
@@ -33,8 +32,7 @@ export default function ContactFooter({ onNavigate, onOpenEnquiry }) {
     setSubError('');
     setIsSubscribing(true);
     try {
-      const result = await subscribeNewsletter(cleaned);
-      setSubMode(result.mode);
+      await subscribeNewsletter(cleaned);
       setSubscribed(true);
       setEmail('');
     } catch (err) {
@@ -64,11 +62,7 @@ export default function ContactFooter({ onNavigate, onOpenEnquiry }) {
             {subscribed ? (
               <div className="inline-flex items-center gap-2 rounded-full bg-volt/20 border border-volt/50 px-5 py-3 text-sm font-medium text-volt">
                 <Check className="h-4 w-4 shrink-0" />
-                <span>
-                  {subMode === 'supabase' || subMode === 'live'
-                    ? 'You’re subscribed! Saved to our mailing list.'
-                    : 'Subscribed (preview mode). Connect Supabase in .env to save signups.'}
-                </span>
+                <span>You’re subscribed! Thanks for joining our mailing list.</span>
               </div>
             ) : (
               <form onSubmit={handleSubscribe} noValidate className="max-w-lg space-y-2">

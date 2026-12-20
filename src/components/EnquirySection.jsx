@@ -43,7 +43,6 @@ export default function EnquirySection({ selectedPlan, preselectedTrainer, prefi
   });
   const [errors, setErrors] = useState({});
   const [submitError, setSubmitError] = useState('');
-  const [submitMode, setSubmitMode] = useState('demo');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submittedRef, setSubmittedRef] = useState(null);
 
@@ -109,7 +108,7 @@ export default function EnquirySection({ selectedPlan, preselectedTrainer, prefi
     setIsSubmitting(true);
 
     try {
-      const result = await submitEnquiry({
+      await submitEnquiry({
         reference_id: refId,
         plan: form.plan,
         full_name: form.fullName.trim(),
@@ -122,7 +121,6 @@ export default function EnquirySection({ selectedPlan, preselectedTrainer, prefi
         notes: form.notes.trim() || 'None',
         botcheck: form.botcheck,
       });
-      setSubmitMode(result.mode);
       setSubmittedRef(refId);
     } catch (err) {
       setSubmitError(err.message || 'Could not submit your enquiry. Please try again.');
@@ -196,25 +194,10 @@ export default function EnquirySection({ selectedPlan, preselectedTrainer, prefi
                     Welcome to APEX, {form.fullName.trim().split(/\s+/)[0]}!
                   </h3>
                   <p className="mx-auto max-w-md text-sm text-dark-on-surface-variant">
-                    {submitMode === 'supabase' || submitMode === 'live' ? (
-                      <>
-                        Your enquiry for the <strong className="text-white">{form.plan}</strong>
-                        {form.plan === 'Family' ? ` (${form.membersCount} members)` : ''} starting{' '}
-                        <strong className="text-white">{form.joinDate}</strong> has been saved to our database.
-                      </>
-                    ) : (
-                      <>
-                        Preview confirmation for <strong className="text-white">{form.plan}</strong>
-                        {form.plan === 'Family' ? ` (${form.membersCount} members)` : ''} starting{' '}
-                        <strong className="text-white">{form.joinDate}</strong>.
-                      </>
-                    )}
+                    Your enquiry for the <strong className="text-white">{form.plan}</strong>
+                    {form.plan === 'Family' ? ` (${form.membersCount} members)` : ''} starting{' '}
+                    <strong className="text-white">{form.joinDate}</strong> has been received. Our team will contact you shortly.
                   </p>
-                  {submitMode === 'demo' && (
-                    <p className="mx-auto max-w-sm text-[11px] text-dark-on-surface-variant/75">
-                      Add <code className="text-volt">VITE_SUPABASE_URL</code> &amp; <code className="text-volt">VITE_SUPABASE_ANON_KEY</code> to <code className="text-volt">.env</code> to save enquiries live to Supabase.
-                    </p>
-                  )}
                   <div className="pt-4">
                     <button
                       type="button"
