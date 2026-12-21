@@ -84,7 +84,7 @@ export default function EnquirySection({ selectedPlan, preselectedTrainer, prefi
       next.email = 'Please enter a valid email address.';
     }
     if (!isValidPhone(phone)) {
-      next.phone = 'Enter a valid 10-digit mobile number (e.g. 0459 427 826 or +61 459 427 826).';
+      next.phone = 'Enter a valid 10-digit mobile number (e.g. 0459427826 or +61459427826).';
     }
     if (!form.joinDate) {
       next.joinDate = 'Please select a preferred joining date.';
@@ -297,7 +297,7 @@ export default function EnquirySection({ selectedPlan, preselectedTrainer, prefi
                         required
                         maxLength={20}
                         autoComplete="tel"
-                        placeholder="0459 427 826 or +61 459 427 826"
+                        placeholder="0459427826 or +61459427826"
                         value={form.phone}
                         aria-invalid={!!errors.phone}
                         aria-describedby={errors.phone ? 'phone-error' : undefined}

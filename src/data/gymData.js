@@ -4,7 +4,7 @@ export const BRAND = {
   tagline: 'Engineered for Strength. Built for Longevity.',
   address: '15 Tempany Way, Koondoola, 6064, WA',
   shortAddress: '15 Tempany Way, Koondoola, WA',
-  phone: '0459 427 826',
+  phone: '0459427826',
   email: 'hello@apexathletic.com',
   hoursWeekday: 'Mon – Fri: 05:00 – 23:00',
   hoursWeekend: 'Sat – Sun: 06:00 – 21:00',
