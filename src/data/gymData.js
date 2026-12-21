@@ -2,9 +2,9 @@ export const BRAND = {
   name: 'APEX',
   fullName: 'APEX Athletic',
   tagline: 'Engineered for Strength. Built for Longevity.',
-  address: '458 Performance Blvd, Midtown District, New York, NY 10018',
-  shortAddress: '458 Performance Blvd, New York',
-  phone: '+1 (212) 555-0194',
+  address: '15 Tempany Way, Koondoola, 6064, WA',
+  shortAddress: '15 Tempany Way, Koondoola, WA',
+  phone: '0459 427 826',
   email: 'hello@apexathletic.com',
   hoursWeekday: 'Mon – Fri: 05:00 – 23:00',
   hoursWeekend: 'Sat – Sun: 06:00 – 21:00',
@@ -373,6 +373,6 @@ export const FAQS = [
   {
     question: 'Is parking available at the club?',
     answer:
-      'Members enjoy 2 hours of validated underground parking directly beneath 458 Performance Blvd, plus secure indoor bike racks and electric vehicle charging bays.',
+      'Members enjoy 2 hours of validated underground parking directly beneath 15 Tempany Way, Koondoola, plus secure indoor bike racks and electric vehicle charging bays.',
   },
 ];

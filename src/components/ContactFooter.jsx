@@ -177,7 +177,7 @@ export default function ContactFooter({ onNavigate, onOpenEnquiry }) {
                 { Icon: Instagram, label: 'Instagram', href: 'https://instagram.com' },
                 { Icon: Youtube, label: 'YouTube', href: 'https://youtube.com' },
                 { Icon: Facebook, label: 'Facebook', href: 'https://facebook.com' },
-                { Icon: MessageCircle, label: 'WhatsApp', href: 'https://wa.me/12125550194' },
+                { Icon: MessageCircle, label: 'WhatsApp', href: 'https://wa.me/61459427826' },
               ].map(({ Icon, label, href }) => (
                 <a
                   key={label}
